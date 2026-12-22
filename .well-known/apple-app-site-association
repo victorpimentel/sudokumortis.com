@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["2FU8QA6K89.com.victorpimentel.NoirFiles"],
+        "components": [
+          { "/": "/case/", "?": { "code": "????????" } }
+        ]
+      }
+    ]
+  }
+}

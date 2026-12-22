@@ -1,0 +1,28 @@
+body {
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  background:linear-gradient(#0b0907c9, #100e0b4a 70%, #100e0bc9), url("/assets/street.webp") center / cover;
+}
+button {font:inherit; background:none; border:none; color:inherit; cursor:pointer}
+button:focus-visible {outline:2px solid var(--gold); outline-offset:4px}
+main {display:grid; flex:1; place-items:center; padding:1.5rem 1rem clamp(2rem,10vh,7rem)}
+.file {
+  width:min(100%,34rem); text-align:center; padding:clamp(1.25rem,5vw,3.25rem);
+  background:linear-gradient(155deg,#261e16fa,#100e0bf7);
+  border:1px solid var(--rule); outline:1px solid var(--rule); outline-offset:-6px;
+  box-shadow:0 1.5rem 4rem #000a;
+}
+h1 {font-size:clamp(2rem,6vw,3.2rem); margin:.6em auto; text-wrap:balance}
+.label {font:1.1rem var(--type); margin:2rem 0 .75rem}
+.ticket {display:flex; align-items:center; justify-content:center; gap:1rem; flex-wrap:wrap}
+code {font:bold clamp(1.5rem,6vw,2rem) monospace; letter-spacing:.08em; user-select:all; color:var(--gold)}
+.copy {font:600 .95rem system-ui; padding:.65rem 1rem; min-height:44px; color:var(--ink); background:var(--paper); border-radius:3px}
+.copy:hover {background:var(--gold)}
+[role="status"] {min-height:2em; font-size:.875rem; padding-top:.3rem; color:var(--gold)}
+.instructions {max-width:25rem; margin:.5rem auto 0; text-wrap:pretty}
+.text-link {font:500 1rem/1.45 system-ui; text-wrap:balance}
+@media (max-width:370px) {
+  nav {gap:.65rem}
+  .ticket {gap:.6rem}
+}
