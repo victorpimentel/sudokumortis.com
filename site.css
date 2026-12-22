@@ -57,15 +57,19 @@ nav a {padding:.45rem 0}
   position:absolute; bottom:3.5%; inset-inline:var(--margin); margin:auto; max-width:24rem;
   display:grid; grid-template-columns:1fr 1fr; gap:clamp(.6rem,2vw,1rem);
 }
-.cover-actions a {
+.cover-actions a,.store {
   display:flex; align-items:center; justify-content:center; min-height:3.5rem;
   border-radius:3px; font:400 1rem/1.25 var(--type); box-shadow:0 3px 18px #000a;
 }
 .explore {gap:.7rem; background:var(--paper); color:var(--ink)}
 .explore span {font:500 1.25rem/1 system-ui}
 .explore:hover {color:#0b0906; background:var(--gold)}
-.store {flex-direction:column; gap:.2rem; border:1px solid var(--gold); background:#100e0bf2}
-.store small {font:500 .75rem/1.2 system-ui,sans-serif; color:var(--gold)}
+.store {
+  gap:clamp(.35rem, 2vw, .7rem); border:1px solid var(--gold); background:#100e0bf2;
+  text-align:left; text-decoration:none;
+}
+.store img {border-radius:22%}
+.store small {display:block; margin-bottom:.2rem; font:500 .75rem/1.2 system-ui,sans-serif; color:var(--gold)}
 .store:hover {background:#261d12}
 .game {
   max-width:72rem; margin:auto; padding:clamp(4rem,8vw,8rem) var(--margin);

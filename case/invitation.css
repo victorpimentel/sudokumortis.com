@@ -21,7 +21,7 @@ code {font:bold clamp(1.5rem,6vw,2rem) monospace; letter-spacing:.08em; user-sel
 .copy:hover {background:var(--gold)}
 [role="status"] {min-height:2em; font-size:.875rem; padding-top:.3rem; color:var(--gold)}
 .instructions {max-width:25rem; margin:.5rem auto 0; text-wrap:pretty}
-.text-link {font:500 1rem/1.45 system-ui; text-wrap:balance}
+.store {width:fit-content; margin:1.6rem auto 0; padding-inline:1.3rem}
 @media (max-width:370px) {
   nav {gap:.65rem}
   .ticket {gap:.6rem}

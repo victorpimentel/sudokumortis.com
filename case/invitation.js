@@ -1,7 +1,7 @@
 // Match the eight-character SeedCode in NoirDomain. No puzzle data leaves this page.
 function readCaseCode(url) {
   const raw = url.searchParams.get("code");
-  if (url.searchParams.size !== 1 || !raw || !/^[a-zA-Z0-9]{8}$/.test(raw)) return null;
+  if (url.hash || url.searchParams.size !== 1 || !raw || !/^[a-zA-Z0-9]{8}$/.test(raw)) return null;
   const code = raw.toUpperCase();
   // 32 theme slots, 5 sizes per theme. Seed zero and unassigned slots aren't playable.
   const packed = (parseInt(code, 36) + 36 ** 8 - 918273645123) % (36 ** 8);

@@ -10,6 +10,10 @@ Run `python3 -m http.server 8000 --bind 127.0.0.1` from this directory and open 
 
 GitHub Pages serves the root of the `main` branch. Keep `CNAME` set to `sudokumortis.com` and preserve `.nojekyll`. Cloudflare manages DNS. The bare domain and www should both resolve to this Pages site.
 
+## App Store link
+
+The home pages and the case invitation use the game's own icon and localized release status. Once the game is available, replace the “Coming soon” links with Apple’s [localized download badges](https://developer.apple.com/app-store/marketing/guidelines/) in both languages. Keep the destination `https://apps.apple.com/app/id6774168242`.
+
 ## Case invitations
 
 Daily and Endless challenges use `https://sudokumortis.com/case/?code=BPUKF44J`. Keep the trailing slash so GitHub Pages needs no redirect. The page selects English or Spanish from the browser and keeps the code when switching languages. To test copying, serve it on localhost or HTTPS. Try a missing code, an invalid code and a valid invitation. Only a valid invitation should offer Copy.
