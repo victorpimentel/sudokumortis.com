@@ -1,0 +1,110 @@
+@font-face {
+  font-family: Limelight;
+  src: url("/assets/Limelight-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Special Elite";
+  src: url("/assets/SpecialElite-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --ink: #100e0b;
+  --paper: #f4e7cb;
+  --gold: #e2b97b;
+  --rule: #cda56e42;
+  --title: Limelight, Georgia, serif;
+  --type: "Special Elite", "Courier New", monospace;
+  --margin: clamp(1.1rem, 6vw, 7rem);
+}
+* {box-sizing:border-box}
+body {margin:0; color:var(--paper); background:var(--ink); font:1rem/1.6 system-ui,sans-serif}
+a {color:inherit; text-underline-offset:.25em}
+a:hover, a[aria-current] {color:var(--gold)}
+a:focus-visible {outline:2px solid var(--gold); outline-offset:5px}
+.skip {position:absolute; z-index:3; top:-10rem; padding:.5rem 1rem; background:var(--ink)}
+.skip:focus {top:0}
+h1,h2,p,figure,blockquote {margin:0}
+h1,h2 {font:400 clamp(2rem,4.5vw,3.75rem)/1.12 var(--title); text-wrap:balance}
+header,footer,nav,.brand,.explore {display:flex; align-items:center}
+header,footer {justify-content:space-between; padding:1.45rem var(--margin)}
+nav {gap:clamp(1rem,3vw,2.4rem); font-size:.96rem; font-weight:500}
+nav a,.brand,.explore {text-decoration:none}
+nav a {padding:.45rem 0}
+.language {border-left:1px solid var(--rule); padding:.1rem 0 .1rem clamp(1rem,3vw,2.4rem); color:var(--gold)}
+.brand {gap:.8rem; font:400 1.25rem var(--title); text-transform:uppercase}
+.brand img {display:block; width:clamp(2.6rem,5vw,3.5rem); height:auto}
+.home header {position:absolute; inset:0 0 auto; z-index:2}
+.cover {
+  position:relative; isolation:isolate; min-height:36rem; height:100vh; height:100svh;
+  text-align:center; overflow:hidden; background:#16110d;
+}
+.street {position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 68%; z-index:-2}
+.cover::before {
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(#080705b8, #0d09059c 29%, transparent 59%, transparent 79%, #0906039e 91%, var(--ink));
+}
+.title {position:absolute; top:28%; transform:translateY(-50%); width:100%; padding:0 1rem; text-shadow:0 .12em .8em #000, 0 1px 2px #000}
+.kicker {
+  display:flex; justify-content:center; align-items:center; gap:1rem; color:var(--gold);
+  font:400 clamp(.76rem,1.2vw,.98rem)/1.4 var(--type); text-transform:uppercase; letter-spacing:.17em;
+}
+.kicker::before,.kicker::after {content:""; width:3.8em; height:1px; background:currentColor; opacity:.7}
+.cover h1 {text-transform:uppercase; font-size:clamp(3rem,min(8.4vw,13vh),9rem); margin:.17em 0 .15em; line-height:1.12}
+.tagline {font:400 clamp(1rem,2vw,1.6rem)/1.45 var(--type); text-wrap:balance}
+.explore {
+  position:absolute; left:50%; bottom:3.5%; transform:translateX(-50%); justify-content:center; gap:.8rem;
+  background:var(--paper); color:var(--ink); padding:.85rem 1.5rem; border-radius:3px;
+  font:400 1rem/1.25 var(--type); white-space:nowrap; box-shadow:0 3px 18px #000a;
+}
+.explore span {font:500 1.25rem/1 system-ui}
+.explore:hover {color:#0b0906; background:var(--gold)}
+.game {
+  max-width:72rem; margin:auto; padding:clamp(4rem,8vw,8rem) var(--margin);
+  display:grid; align-items:center; grid-template-columns:1.4fr 1fr; gap:clamp(3rem,8vw,7rem);
+}
+.copy .kicker {justify-content:flex-start}
+.copy .kicker::before {display:none}
+.game h2,.ledger h2 {margin-top:1rem}
+blockquote {color:var(--gold); padding-left:1.3rem; margin:2rem 0; border-left:2px solid var(--gold); font:1.22rem/1.5 var(--type)}
+cite {display:block; margin-top:.5rem; font:italic 1.2rem Georgia,serif; color:var(--paper)}
+cite::before {content:"— "}
+.game p:not(.kicker),.ledger p:not(.kicker),article p {color:#e0d6c4; margin-top:1.1rem; font-size:1.08rem; line-height:1.76}
+figure {justify-self:center; width:min(100%,18rem)}
+figure img {display:block; width:100%; height:auto; border-radius:14%/6.44%; box-shadow:0 0 0 5px #060503,0 0 0 6px #8f7857,0 1.6rem 4rem #000a}
+.ledger {border-top:1px solid var(--rule); background:radial-gradient(ellipse at top,#2a1f15,transparent 85%); text-align:center; padding:clamp(4rem,7vw,7rem) var(--margin)}
+.ledger p {max-width:41rem; margin-inline:auto; text-wrap:pretty}
+.text-link {display:inline-block; margin-top:1.6rem; color:var(--gold); font:1.1rem var(--type)}
+.document header,footer {border-bottom:1px solid var(--rule)}
+.document {background:linear-gradient(#211911, transparent 24rem),var(--ink)}
+article {max-width:46rem; width:calc(100% - 2 * var(--margin)); margin:clamp(3rem,7vw,6rem) auto}
+article h1 {margin-bottom:2rem}
+article h2 {font-size:clamp(1.6rem,3vw,2rem); margin:2.5rem 0 .6rem}
+article a {color:var(--gold); overflow-wrap:anywhere}
+footer {border-top:1px solid var(--rule); border-bottom:0; gap:.8rem; color:#c6bba8}
+footer nav {font-size:.88rem}
+@media(max-width:760px) {
+  .brand span {display:none}
+  .game {grid-template-columns:1fr; gap:3rem; max-width:36rem}
+  .game figure {max-width:76%}
+  .cover h1 {font-size:clamp(2.7rem,11.6vw,5.7rem); max-width:5.7em; margin:.2em auto; line-height:1}
+  .title {top:30%}
+  .tagline {font-size:clamp(.94rem,3.9vw,1.25rem); max-width:23rem; margin:auto}
+  .kicker {gap:.7em; letter-spacing:.11em; font-size:.74rem}
+  .kicker::before,.kicker::after {width:2.2em}
+  .copy .kicker::after {display:none}
+  header {padding-block:1rem}
+  nav {font-size:.875rem}
+  footer {flex-direction:column-reverse; gap:.4rem}
+}
+@media(max-height:620px) and (min-width:600px) {
+  .cover {min-height:23rem}
+  .title {top:32%}
+  .cover h1 {font-size:min(7vw,14vh); max-width:none; margin:.12em auto}
+  .tagline {font-size:1rem; max-width:none}
+  .brand img {width:2.4rem}
+  .explore {padding:.55rem 1rem}
+  header {padding-block:.7rem}
+}
+@media(prefers-reduced-motion:no-preference) {html {scroll-behavior:smooth}}
